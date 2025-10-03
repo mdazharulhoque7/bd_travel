@@ -1,0 +1,98 @@
+.navbar {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    gap: 1rem;
+    padding: 0.5rem 1rem;
+    align-items: stretch;
+    justify-content: space-between;
+    overflow: hidden;
+    z-index: 100;
+
+}
+
+.navbar .nav {
+    list-style: none;
+    align-items: stretch;
+    gap: 1rem;
+}
+
+.navbar .nav-item {
+    position: relative;
+    cursor:pointer;
+    transition: var(--transition);
+}
+
+.navbar .nav-item:hover > .nav-link {
+    color: var(--color-primary);
+}
+
+.navbar .nav-link .chevron-icon {
+    transition: var(--transition);
+}
+
+.navbar .nav-item > .nav-drop {
+    position:absolute;
+    top: 10;
+    left: 0;
+    width: 450px;
+    margin: 40px 0 0 0;
+    /* opacity: 0; */
+    z-index: 110;
+}
+
+.navbar .nav-item:hover .nav-link .chevron-icon {
+    transform: rotate(-180deg);
+}
+
+.navbar .nav-item:hover > .nav-drop {
+    transition: var(--transition);
+    overflow: visible;
+    height: auto;
+    transform: translate(0, -10px); 
+    opacity: 1;
+}
+
+.navbar .drop-wrapper {
+    display: grid;
+    background: rgba(var(--color-bg-secondary-rgb), 0.9);
+    padding: 1rem;
+    grid-template-columns: auto 200px;
+    gap: 1rem;
+    border-radius: 1.5rem;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+}
+
+.navbar .drop-wrapper .left-column {
+    background: var(--color-bg-secondary);
+    padding: 1rem;
+    border-radius: 1.5rem;
+}
+
+.navbar .drop-wrapper .service {
+    gap: 1rem;
+    margin: 15px 0;
+    transition: var(--transition);
+}
+
+.navbar .drop-wrapper .icon {
+    color: var(--color-primary);
+    font-size: 18px;
+}
+
+.navbar .drop-wrapper h2 {
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.navbar .drop-wrapper h4,
+.navbar .drop-wrapper p {
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.navbar .drop-wrapper p {
+    font-weight: 400;
+}
+
